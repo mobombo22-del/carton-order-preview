@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="كرتونة">
+  <rect width="192" height="192" rx="40" fill="#0f5c4d"/>
+  <path d="M96 34 42 62v68l54 28 54-28V62L96 34Z" fill="#ffd9a3" opacity="0.16"/>
+  <path d="M96 40 50 64l46 24 46-24-46-24Z" fill="#f4e7d0"/>
+  <path d="M50 64v60l42 22V88L50 64Z" fill="#e8d6b8"/>
+  <path d="M142 64v60l-42 22V88l42-24Z" fill="#d9c3a0"/>
+  <path d="M96 88v58" stroke="#0f5c4d" stroke-width="4" stroke-linecap="round"/>
+  <rect x="86" y="28" width="20" height="30" rx="5" fill="#d98324"/>
+  <text x="96" y="168" font-family="Tahoma, Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">كراتين</text>
+</svg>
