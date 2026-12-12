@@ -1,0 +1,15 @@
+{
+  "name": "معاينة طلبية كراتين",
+  "short_name": "طلبيه كراتين",
+  "description": "أداة لتاجر الجملة: حساب إجمالي الطلبية بالكراتين ونسخ ملخص جاهز لواتساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#0f5c4d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
